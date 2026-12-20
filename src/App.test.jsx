@@ -8,5 +8,5 @@ test('renders the heading', () => {
 
 test('shows the build label', () => {
   render(<App />)
-  expect(screen.getByText(/Build: v1/)).toBeInTheDocument()
+  expect(screen.getByText(/Build: v2/)).toBeInTheDocument()
 })
